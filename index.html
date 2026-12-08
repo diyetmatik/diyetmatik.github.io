@@ -1,18 +1,99 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diyetmatik · Diyetmatik</title>
+<title>Diyetmatik: Diyet &amp; Kalori · Türk mutfağıyla kalori takibi</title>
+<meta name="description" content="Türk mutfağına göre kalori ve diyet takibi: kepçe, kase, dilimle yemek kaydı, sesle kayıt, haftalık plan, Ramazan modu. Ücretsiz, hesapsız, reklamsız.">
+<meta property="og:title" content="Diyetmatik: Diyet &amp; Kalori">
+<meta property="og:description" content="Türk mutfağıyla kalori takibi. Ücretsiz, hesapsız, reklamsız.">
+<meta property="og:image" content="https://diyetmatik.github.io/img/paylasim.png">
+<meta property="og:url" content="https://diyetmatik.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6839571661">
+<link rel="icon" href="img/simge-192.png"><link rel="apple-touch-icon" href="img/simge-192.png">
 <style>
-:root{--bg:#fafaf7;--fg:#1d2420;--muted:#5d6a63;--card:#fff;--line:#e3e7e4;--accent:#2f8f5b}
-@media (prefers-color-scheme:dark){:root{--bg:#121614;--fg:#e8ede9;--muted:#9aa8a0;--card:#1b201d;--line:#2a312d;--accent:#5cc28a}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
-nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px}nav a{color:var(--accent);text-decoration:none;font-weight:600}
-h1{font-size:28px;line-height:1.25;margin:0 0 4px}h2{font-size:18px;margin:0 0 8px}
-.muted{color:var(--muted);font-size:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
-p{margin:0 0 10px}a{color:var(--accent)}
-</style></head><body><main>
-<nav><a href="./">Diyetmatik</a><a href="gizlilik.html">Gizlilik</a><a href="saglik-uyarisi.html">Sağlık uyarısı</a><a href="destek.html">Destek</a></nav>
-<h1>Diyetmatik: Diyet &amp; Kalori</h1>
-<p>Türk mutfağına göre kalori ve besin takibi: ev ölçüleriyle yemek kaydı, sesle kayıt, Ramazan modu, aile ve bütçe planı.</p>
-<p><a href="gizlilik.html">Gizlilik Politikası</a> · <a href="saglik-uyarisi.html">Sağlık Uyarısı</a> · <a href="destek.html">Destek</a></p>
-</main></body></html>
+:root{--bg:#FBF7F0;--fg:#36433C;--muted:#7E8882;--card:#fff;--line:#EEE6DA;--green:#17704A;--orange:#EE8A2A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 ui-rounded,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--green)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+header.top .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--green);text-decoration:none;font-size:19px}
+header.top img{width:36px;height:36px;border-radius:9px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:24px 0 48px}
+.hero h1{font-size:44px;line-height:1.12;margin:0 0 14px;color:var(--green)}
+.hero h1 span{color:var(--orange)}
+.hero p.lead{font-size:20px;margin:0 0 24px}
+.cta{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;font-size:18px}
+.cta:hover{opacity:.9}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pills span{background:#E7F1EA;color:var(--green);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.hero .phone{justify-self:center;width:280px;max-width:100%;border-radius:40px;border:8px solid #36433C;box-shadow:0 18px 50px rgba(54,67,60,.22)}
+h2{font-size:30px;color:var(--green);margin:0 0 20px;text-align:center}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;padding-bottom:56px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.f .e{font-size:28px}.f h3{margin:6px 0;font-size:18px}.f p{margin:0;color:var(--muted);font-size:15px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 24px;margin:0 -20px 40px}
+.shots img{width:220px;flex:none;border-radius:22px;scroll-snap-align:center;box-shadow:0 8px 24px rgba(54,67,60,.12)}
+.trust{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-bottom:56px}
+.trust h3{margin:0 0 6px;font-size:17px;color:var(--green)}.trust p{margin:0;font-size:15px;color:var(--muted)}
+.end{text-align:center;padding:0 0 56px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--muted)}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}footer nav a{font-weight:600;text-decoration:none}
+@media (max-width:760px){.hero{grid-template-columns:1fr;text-align:center;gap:28px}.hero h1{font-size:34px}.pills{justify-content:center}.hero .phone{width:240px}}
+</style></head><body>
+<div class="wrap">
+<header class="top"><a class="brand" href="./"><img src="img/simge-192.png" alt="">Diyetmatik</a><a href="https://apps.apple.com/tr/app/id6839571661">App Store</a></header>
+
+<section class="hero">
+<div>
+<h1>Türk mutfağıyla <span>kalori takibi</span></h1>
+<p class="lead">Kepçe, kase, dilim… Yediğini alıştığın ölçülerle kaydet ya da sesle söyle. Hedefini belirle, gerisini Diyetmatik’e bırak.</p>
+<a class="cta" href="https://apps.apple.com/tr/app/id6839571661">App Store’dan ücretsiz indir</a>
+<div class="pills"><span>Ücretsiz</span><span>Hesap gerekmez</span><span>Reklam yok</span><span>Veriler telefonunda</span></div>
+</div>
+<img class="phone" src="img/bugun.webp" alt="Diyetmatik bugün ekranı: kalori halkası ve öğünler" width="420" height="911">
+</section>
+
+<h2>Neler var?</h2>
+<section class="features">
+<div class="f"><div class="e">🍲</div><h3>Türk mutfağıyla kalori takibi</h3><p>Ev yemeklerinden paketli ürünlere 400'ü aşkın yiyecek. Gram yerine kepçe, kase, dilim gibi alıştığın ölçülerle gir.</p></div>
+<div class="f"><div class="e">🎙️</div><h3>Sesle, barkodla, etiketle</h3><p>Ne yediğini söyle, o yazsın. Barkod okut ya da besin etiketinin fotoğrafını çek, değerler dolsun.</p></div>
+<div class="f"><div class="e">🎯</div><h3>Sana göre hedef</h3><p>Yaşına, boyuna, kilona ve hareketine göre kalori, makro ve su hedefi. Birkaç hafta sonra gerçek kilo değişimine göre kendini ayarlar.</p></div>
+<div class="f"><div class="e">🗓️</div><h3>Haftalık plan ve alışveriş</h3><p>Hedefine uygun haftalık menü ve alışveriş listesi tek dokunuşla hazır. Bütçe modu ve aile planı da var.</p></div>
+<div class="f"><div class="e">🌙</div><h3>Oruç ve Ramazan</h3><p>81 il için imsak ve iftar vakitleri, sahur ve iftar öğünleri, aralıklı oruç zamanlayıcısı ve hatırlatmalar.</p></div>
+<div class="f"><div class="e">💉</div><h3>GLP-1 ilacı kullananlara</h3><p>Yüksek protein hedefi, yan etki takibi ve kas kaybına karşı kuvvet rutini. İlaç önermez, hekiminin önerisini destekler.</p></div>
+<div class="f"><div class="e">🍽️</div><h3>Dışarıda ve özel günlerde</h3><p>Düğün, bayram ya da davet öncesi günlerini dengele. Zincir restoranların 200'ü aşkın menü ürünü resmi değerleriyle.</p></div>
+<div class="f"><div class="e">🏅</div><h3>Motivasyon</h3><p>50 rozet, 24 meydan okuma, haftalık rapor, Apple Sağlık ile adım ve yürüyüş kalorisi, ana ekran widget’ı.</p></div>
+</section>
+
+<h2>Ekranlar</h2>
+<div class="shots">
+<img src="img/ekran-02.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-03.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-04.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-05.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-06.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-07.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-08.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-09.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+<img src="img/ekran-10.webp" alt="Diyetmatik ekran görüntüsü" loading="lazy" width="420" height="913">
+</div>
+
+<section class="trust">
+<div><h3>Bilime dayalı</h3><p>Hesaplamalar hakemli çalışmalara ve klinik kılavuzlara dayanır; kaynakları uygulamada görebilirsin. Çok düşük kalori ve çok hızlı kilo kaybı önerilmez.</p></div>
+<div><h3>Gizliliğe saygılı</h3><p>Hesap zorunlu değil, reklam ve takip yok. Verilerin yalnızca telefonunda kalır; istersen dosyaya yedekleyip yeni telefonuna taşırsın. <a href="gizlilik.html">Gizlilik</a></p></div>
+<div><h3>Tamamen ücretsiz</h3><p>Tüm özellikler ücretsiz. Soru ve önerilerin için <a href="destek.html">destek sayfası</a>.</p></div>
+</section>
+
+<section class="end">
+<h2>Hemen başla</h2>
+<a class="cta" href="https://apps.apple.com/tr/app/id6839571661">App Store’dan ücretsiz indir</a>
+<p class="muted" style="color:var(--muted);font-size:14px;margin-top:12px">iPhone için</p>
+</section>
+
+<footer>
+<nav><a href="gizlilik.html">Gizlilik Politikası</a><a href="saglik-uyarisi.html">Sağlık Uyarısı</a><a href="destek.html">Destek</a></nav>
+<p>Diyetmatik bir bilgilendirme ve takip uygulamasıdır; tıbbi tavsiye, teşhis veya tedavi yerine geçmez. Hamilelik, emzirme, diyabet, böbrek hastalığı ya da yeme bozukluğu öyküsü gibi durumlarda bir programa başlamadan önce hekimine danış.</p>
+<p>Apple, App Store ve Apple Sağlık, Apple Inc.’in ticari markalarıdır.</p>
+</footer>
+</div>
+</body></html>
